@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>电梯门类型选择系统 API</title>
+    <style>
+        body {
+            font-family: system-ui, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        .card {
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 30px;
+            backdrop-filter: blur(10px);
+        }
+        h1 { margin-top: 0; }
+        code {
+            background: rgba(0,0,0,0.3);
+            padding: 2px 6px;
+            border-radius: 6px;
+        }
+        .endpoint {
+            background: rgba(0,0,0,0.3);
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>🚪 电梯门类型智能选择系统 API</h1>
+        <p>Copilot 插件已就绪！</p>
+
+        <h2>使用方式</h2>
+        <p>在 Teams Copilot 中输入自然语言查询：</p>
+        <div class="endpoint">
+            <code>帮我查一下Z2标准、C2开门、宽1100高2200、载重1150kg、速度1.0m/s的门</code>
+        </div>
+        <div class="endpoint">
+            <code>需要防火门，国标E120等级，进口电机</code>
+        </div>
+
+        <h2>API 端点</h2>
+        <p><code>POST /api/select-door</code></p>
+        <p><code>GET /api/select-door?std=Z2&method=C2&width=1100...</code></p>
+
+        <hr>
+        <p style="font-size: 12px; opacity: 0.7;">数据版本: 2026.1.10 | 如有疑问请联系技术支持</p>
+    </div>
+</body>
+</html>

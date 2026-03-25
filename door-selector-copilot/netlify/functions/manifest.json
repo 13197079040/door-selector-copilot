@@ -1,0 +1,34 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "电梯门类型智能选择",
+  "name_for_model": "door_selector",
+  "description_for_human": "根据电梯参数智能匹配最合适的门类型",
+  "description_for_model": "这是一个电梯门选择助手。用户可以提供电梯参数（执行标准、开门方式、尺寸、载重、速度、防火要求、电机产地等），系统会返回所有匹配的门类型，包括详细规格和说明。",
+  "api": {
+    "type": "openapi",
+    "url": "https://your-app.netlify.app/.netlify/functions/select-door",
+    "has_user_authentication": false
+  },
+  "auth": {
+    "type": "none"
+  },
+  "capabilities": {
+    "conversation_starters": [
+      {
+        "text": "帮我查一下Z2标准、C2开门、宽1100高2200、载重1150kg、速度1.0m/s的门"
+      },
+      {
+        "text": "需要防火门，国标E120等级，进口电机"
+      },
+      {
+        "text": "宽1000mm、高2100mm、速度2.5m/s的门有哪些？"
+      },
+      {
+        "text": "载重2000kg以上，速度3m/s的电梯门"
+      }
+    ]
+  },
+  "logo_url": "https://your-app.netlify.app/logo.png",
+  "contact_email": "your-email@company.com",
+  "legal_info_url": "https://your-app.netlify.app/legal"
+}
